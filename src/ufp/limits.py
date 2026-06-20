@@ -1,0 +1,27 @@
+"""Global resource caps for hostile inputs."""
+
+from __future__ import annotations
+
+# Archive / zip
+MAX_UNCOMPRESSED_BYTES = 100 * 1024 * 1024  # 100 MiB total per archive walk
+MAX_COMPRESSION_RATIO = 100
+MAX_ZIP_DEPTH = 8
+MAX_ZIP_ENTRIES = 10_000
+MAX_ENTRY_NAME_LEN = 4096
+
+# XML
+MAX_XML_DEPTH = 50
+MAX_XML_ENTITIES = 100
+MAX_XML_INPUT_BYTES = 16 * 1024 * 1024
+
+# Text / JSON stream
+MAX_TEXT_BYTES = 32 * 1024 * 1024
+MAX_JSON_VALUE_DEPTH = 64
+
+# PDF
+MAX_PDF_PAGES = 500
+MAX_PDF_OBJECT_BYTES = 8 * 1024 * 1024
+
+# Concurrent workers
+WORKER_TIMEOUT_SEC = 120.0
+DEFAULT_POOL_WORKERS = 4
