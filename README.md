@@ -5,7 +5,7 @@ Detect format from bytes, parse structured/text/document/media content, recover 
 ## Install
 
 ```bash
-cd VISCR_ASSESMENT
+cd project_folder
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 # Optional OCR (requires Tesseract on PATH):
